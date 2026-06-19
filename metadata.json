@@ -1,0 +1,6 @@
+{
+  "name": "Poster Archive",
+  "description": "An elegant, minimalist poster archive displaying hand-crafted graphic design posters with rich stories, interactive detail overlays, and customizable layouts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
